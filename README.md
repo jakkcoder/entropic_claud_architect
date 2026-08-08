@@ -23,6 +23,6 @@ Study workspace for Anthropic’s **Claude Certified Architect: Foundations** ex
 13. Claude Code built-in tools
 
 ## How to use
-1. Work one chapter folder at a time (`notes.md`, `labs/`, `diagrams/`).
+1. Work one chapter folder at a time (`notes.md`, `labs/`).
 2. After chapters, summarize into `domains/` by exam weight.
 3. Drill scenarios in `practice/`.
