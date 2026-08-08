@@ -1,0 +1,8 @@
+# Claude API (Bedrock) — chapter labs
+anthropic[bedrock]>=0.121.0
+python-dotenv>=1.0.0
+boto3>=1.35.0
+
+# Interactive notebooks / # %% cells
+ipykernel>=7.0.0
+jupyter>=1.0.0
